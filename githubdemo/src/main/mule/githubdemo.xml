@@ -10,5 +10,6 @@ http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/htt
 	<flow name="githubdemoFlow" doc:id="3efe9ad3-65ef-4ca8-9354-aed0193059e5" >
 		<http:listener doc:name="Listener" doc:id="cd832cf7-90fe-42f6-a320-c1388a84992d" config-ref="HTTP_Listener_config" path="/test"/>
 		<set-payload value='#["this is github demo"]' doc:name="Set Payload" doc:id="0e2c199e-1ee3-4bec-9cff-5f3331734b71" />
+		<logger level="INFO" doc:name="Logger" doc:id="8312440c-137f-4af4-b875-d8b4044b926c" message='#["this is project demo"]'/>
 	</flow>
 </mule>
